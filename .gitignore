@@ -1,0 +1,15 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Input data (downloaded from public sources; see CLAUDE.md "Data sources")
+data/
+
+# Generated outputs (supplier-level indicators, samples, signed review)
+outputs/
+
+# Local / personal settings
+.claude/settings.local.json
+.DS_Store

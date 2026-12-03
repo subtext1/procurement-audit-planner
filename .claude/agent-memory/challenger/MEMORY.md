@@ -1,0 +1,1 @@
+- [Pack reading how-to](pack-reading-howto.md) — where sample recipes, figure ids, PBC links, caveats sit; builder limits on sampling

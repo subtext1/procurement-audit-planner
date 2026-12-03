@@ -1,0 +1,2 @@
+- [rules.json shape quirks](rules-json-shape.md): type 'approval' not 'approver'; notice threshold on 'process' rules; cap split top20 row_ids
+- [Supplier name quirks](supplier-name-quirks.md): LTD/TA trading-as form; copy top20 items in self_check so names don't leak

@@ -1,0 +1,2 @@
+- [Ids in prose read as typed figures](prose-typed-figure-ids.md) — refer to other risks in words; rule ids only inside [rule:] tags
+- [New risks in a revision: fields list](revision-new-risk-fields.md) — include risk_id in fields; override labels the whole new risk
