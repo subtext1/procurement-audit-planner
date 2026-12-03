@@ -139,12 +139,11 @@ The deterministic scripts can also be run directly, for example:
 .venv/bin/python scripts/checks/tests/test_checks.py
 .venv/bin/python .claude/skills/audit-program/tests/test_build_pack.py
 
->This is not an official West Berkshire Council project. 
-Its outputs are **risk indicators to investigate**. 
-They are not findings, and they never imply wrongdoing by the council, any
-> department or any supplier.
-
 ```
+> This is not an official West Berkshire Council
+> project. Its outputs are **risk indicators to investigate**. They are
+> not findings, and they never imply wrongdoing by the council, any
+> department or any supplier.
 
 ## Author
 
