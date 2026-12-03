@@ -1,8 +1,8 @@
 # Procurement Audit Planning Agent
 
 A demonstration of how a **multi-agent architecture** can automate
-procurement audits, built with [Claude Code](https://claude.com/claude-code)
-and run on **real public data** from West Berkshire Council.
+procurement audits, built and run on **real public data** 
+from West Berkshire Council.
 
 The architecture has four parts:
 
@@ -15,14 +15,11 @@ The architecture has four parts:
   every quote, figure and sample.
 - **Human gates** leave the decisions with a human auditor, who approves
   the risks in scope and signs off the final audit pack.
+- Also included are deterministic scripts can also be run directly and that are 
+  not depend on a model. 
 
 The result is a cross-checked audit planning pack in which every rating
 traces back to a rule, a data metric or a past audit finding.
-
-> **Proof of concept.** This is not an official West Berkshire Council
-> project. Its outputs are **risk indicators to investigate**. They are
-> not findings, and they never imply wrongdoing by the council, any
-> department or any supplier.
 
 ## Why
 
@@ -107,9 +104,6 @@ scripts/                  data cleaning, contract parsing, indicator tests, self
 
 ## Data
 
-All inputs are public. Download them yourself into `data/`, which is
-treated as read-only:
-
 | Path | Source |
 | --- | --- |
 | `data/contract-rules.pdf` | West Berkshire Council Contract Procedure Rules (Constitution Part 8) |
@@ -117,22 +111,18 @@ treated as read-only:
 | `data/contracts.csv` | Contracts Finder export of awarded notices for "West Berkshire Council" |
 | `data/committee/*.pdf` | Governance Committee papers: internal audit completed-work reports, Internal Audit Plan 2025–28, Risk Management Strategy 2024–2027 |
 
-See `CLAUDE.md` for the exact export settings and parsing rules.
-
 Generated outputs are excluded from the repository on purpose. They list
 named suppliers next to risk indicators, which could be misread out of
 context, and they include the auditor's sign-off.
 
 ## Running it
 
-Requirements: Python 3.12, [Claude Code](https://claude.com/claude-code).
+Requirements: Python 3.12
 
 ```bash
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
-
-Then, in Claude Code, in this folder:
 
 1. `/extract-rules`: builds `outputs/rules.json`.
 2. Ask Claude to run the **spend-analyst** and **findings-analyst** sub-agents.
@@ -148,6 +138,12 @@ The deterministic scripts can also be run directly, for example:
 .venv/bin/python scripts/checks/run_checks.py
 .venv/bin/python scripts/checks/tests/test_checks.py
 .venv/bin/python .claude/skills/audit-program/tests/test_build_pack.py
+
+>This is not an official West Berkshire Council project. 
+Its outputs are **risk indicators to investigate**. 
+They are not findings, and they never imply wrongdoing by the council, any
+> department or any supplier.
+
 ```
 
 ## Author
