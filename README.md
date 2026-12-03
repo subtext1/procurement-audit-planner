@@ -150,6 +150,10 @@ The deterministic scripts can also be run directly, for example:
 .venv/bin/python .claude/skills/audit-program/tests/test_build_pack.py
 ```
 
+## Author
+
+Built by Li Farah.
+
 ## Licence
 
-<!-- TODO: choose a licence (e.g. MIT) before publishing -->
+Released under the [MIT License](LICENSE).
